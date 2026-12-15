@@ -1232,6 +1232,7 @@ Available for MacOS, Linux, & Windows<br>
 | [Photo Creator](https://photos.icons8.com/creator)| Create your own photos instead of searching for stock |
 | [Visme](https://www.visme.co/)| Create presentations, infographics and more |
 | [Infogram](https://infogram.com/)| Create infograms |
+| [LiveGap Charts](https://charts.licegap.com/)| Create  animated charts and graphs online |
 | [ChartGo](https://www.chartgo.com/)| Create charts and graphs online |
 | [Cartoon Photo](https://cartoon.pho.to/)| Turn photos into cartoons |
 | [Whimsical](https://whimsical.com/)| Wireframes, diagrams and more (4 free) |
